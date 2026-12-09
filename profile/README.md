@@ -48,6 +48,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Desire_516w](https://github.com/HTC-Open-Source/Desire_516w) | | | ✓ | | | | | | |
 | [Desire_526](https://github.com/HTC-Open-Source/Desire_526) | | | | ✓ | | | | | |
 | [Desire_530](https://github.com/HTC-Open-Source/Desire_530) | | | | ✓ | | | | | |
+| [Desire_600](https://github.com/HTC-Open-Source/Desire_600) | | | ✓ | | | | | | |
 | [Desire_601](https://github.com/HTC-Open-Source/Desire_601) | | | ✓ | | | | | | |
 | [Desire_610](https://github.com/HTC-Open-Source/Desire_610) | | | ✓ | | | | | | |
 | [Desire_616](https://github.com/HTC-Open-Source/Desire_616) | | | ✓ | | | | | | |
