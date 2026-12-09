@@ -31,6 +31,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Desire_20_plus](https://github.com/HTC-Open-Source/Desire_20_plus) | | | | | | | ✓ | | | | | |
 | [Desire_20_pro](https://github.com/HTC-Open-Source/Desire_20_pro) | | | | | | | ✓ | | | | | |
 | [Desire_210](https://github.com/HTC-Open-Source/Desire_210) | | | | | | | | | | ✓ | | ✓ |
+| [Desire_21_pro_5G](https://github.com/HTC-Open-Source/Desire_21_pro_5G) | | | | | | | | | | | | |
 | [Desire_22_pro](https://github.com/HTC-Open-Source/Desire_22_pro) | | | | | | | | | ✓ | | | |
 | [Desire_310](https://github.com/HTC-Open-Source/Desire_310) | | | | | | | | | | | | |
 | [Desire_310_dual_sim](https://github.com/HTC-Open-Source/Desire_310_dual_sim) | | | | | | | | | | | | |
