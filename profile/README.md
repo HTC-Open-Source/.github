@@ -39,6 +39,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Desire_316](https://github.com/HTC-Open-Source/Desire_316) | | | ✓ | | | | | | |
 | [Desire_326G_dual_sim](https://github.com/HTC-Open-Source/Desire_326G_dual_sim) | | | | ✓ | | | | | |
 | [Desire_4G_LTE](https://github.com/HTC-Open-Source/Desire_4G_LTE) | | ✓ | | | | | | | |
+| [Desire_500](https://github.com/HTC-Open-Source/Desire_500) | | | ✓ | | | | | | |
 | [Desire_510](https://github.com/HTC-Open-Source/Desire_510) | | | ✓ | ✓ | | | | | |
 | [Desire_516](https://github.com/HTC-Open-Source/Desire_516) | | | ✓ | | | | | | |
 | [Desire_516_dual_sim](https://github.com/HTC-Open-Source/Desire_516_dual_sim) | | | ✓ | | | | | | |
