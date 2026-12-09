@@ -69,6 +69,14 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Droid_Incredible_2](https://github.com/HTC-Open-Source/Droid_Incredible_2) | ✓ | | | | | | | |
 | [E9_plus_dual_sim](https://github.com/HTC-Open-Source/E9_plus_dual_sim) | | | | | ✓ | | | |
 | [EVO_3D](https://github.com/HTC-Open-Source/EVO_3D) | | | ✓ | | | | | |
+| [EVO_4G](https://github.com/HTC-Open-Source/EVO_4G) | ✓ | | ✓ | ✓ | | | | |
+| [EVO_4G_LTE](https://github.com/HTC-Open-Source/EVO_4G_LTE) | | | ✓ | ✓ | | | | |
 | [EVO_4G_plus](https://github.com/HTC-Open-Source/EVO_4G_plus) | ✓ | | ✓ | | | | | |
+| [EVO_Design_4G](https://github.com/HTC-Open-Source/EVO_Design_4G) | ✓ | | ✓ | | | | | |
+| [EVO_Shift_4G](https://github.com/HTC-Open-Source/EVO_Shift_4G) | ✓ | | | | | | | |
+| [EVO_V_4G](https://github.com/HTC-Open-Source/EVO_V_4G) | | | ✓ | | | | | |
+| [EVO_View_4G](https://github.com/HTC-Open-Source/EVO_View_4G) | ✓ | | | | | | | |
+| [EVO_WiMAX](https://github.com/HTC-Open-Source/EVO_WiMAX) | ✓ | | | | | | | |
+| [Explorer](https://github.com/HTC-Open-Source/Explorer) | ✓ | | | | | | | |
 | [HTC_U23](https://github.com/HTC-Open-Source/HTC_U23) · [device trees](https://github.com/HTC-Open-Source/HTC_U23-devicetrees) | | | | | | | | ✓ |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | |
