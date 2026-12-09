@@ -68,6 +68,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Droid_Eris](https://github.com/HTC-Open-Source/Droid_Eris) | ✓ | | | | | | | |
 | [Droid_Incredible](https://github.com/HTC-Open-Source/Droid_Incredible) | ✓ | ✓ | ✓ | | | | | |
 | [Droid_Incredible_2](https://github.com/HTC-Open-Source/Droid_Incredible_2) | ✓ | | | | | | | |
+| [E1](https://github.com/HTC-Open-Source/E1) | | | ✓ | | | | | |
 | [E9_plus_dual_sim](https://github.com/HTC-Open-Source/E9_plus_dual_sim) | | | | | ✓ | | | |
 | [EVO_3D](https://github.com/HTC-Open-Source/EVO_3D) | | | ✓ | | | | | |
 | [EVO_4G](https://github.com/HTC-Open-Source/EVO_4G) | ✓ | | ✓ | ✓ | | | | |
