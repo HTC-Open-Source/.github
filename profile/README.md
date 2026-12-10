@@ -101,5 +101,6 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [HTC_U20_5G](https://github.com/HTC-Open-Source/HTC_U20_5G) | | | | | | | | | ✓ | | |
 | [HTC_U23](https://github.com/HTC-Open-Source/HTC_U23) · [device trees](https://github.com/HTC-Open-Source/HTC_U23-devicetrees) | | | | | | | | | | | ✓ |
 | [HTC_U23_pro](https://github.com/HTC-Open-Source/HTC_U23_pro) · [device trees](https://github.com/HTC-Open-Source/HTC_U23_pro-devicetrees) | | | | | | | | | | | ✓ |
+| [HTC_U_Play](https://github.com/HTC-Open-Source/HTC_U_Play) | | | | | ✓ | | | | | | |
 | [Hero](https://github.com/HTC-Open-Source/Hero) | | | ✓ | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | |
