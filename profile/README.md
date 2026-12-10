@@ -109,7 +109,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [HTC_U24_pro](https://github.com/HTC-Open-Source/HTC_U24_pro) · [device trees](https://github.com/HTC-Open-Source/HTC_U24_pro-devicetrees) | | | | | | | | | | | | | ✓ |
 | [HTC_U_Play](https://github.com/HTC-Open-Source/HTC_U_Play) | | | | | | ✓ | | | | | | | |
 | [HTC_U_Ultra](https://github.com/HTC-Open-Source/HTC_U_Ultra) | | | | | | ✓ | | | | | | | |
-| [Hero](https://github.com/HTC-Open-Source/Hero) | | | | ✓ | | | | | | | | | |
+| [Hero](https://github.com/HTC-Open-Source/Hero) | ✓ | | | ✓ | | | | | | | | | |
 | [Hero_S](https://github.com/HTC-Open-Source/Hero_S) | ✓ | | | | | | | | | | | | |
 | [INFOBAR_A02](https://github.com/HTC-Open-Source/INFOBAR_A02) | | | | ✓ | | | | | | | | | |
 | [Incredible_S](https://github.com/HTC-Open-Source/Incredible_S) | | ✓ | | | | | | | | | | | |
@@ -117,6 +117,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [J](https://github.com/HTC-Open-Source/J) | | ✓ | | ✓ | | | | | | | | | |
 | [J_Butterfly](https://github.com/HTC-Open-Source/J_Butterfly) | | | | ✓ | | | | | | | | | |
 | [J_One](https://github.com/HTC-Open-Source/J_One) | | | | ✓ | | | | | | | | | |
+| [Jetstream](https://github.com/HTC-Open-Source/Jetstream) | ✓ | | | | | | | | | | | | |
 | [ONE_SC](https://github.com/HTC-Open-Source/ONE_SC) | | ✓ | | | | | | | | | | | |
 | [One_A9](https://github.com/HTC-Open-Source/One_A9) | | | | | ✓ | | | | | | | | |
 | [One_E9](https://github.com/HTC-Open-Source/One_E9) | | | | | ✓ | | | | | | | | |
