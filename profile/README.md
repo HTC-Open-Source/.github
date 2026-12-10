@@ -107,5 +107,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [HTC_U_Ultra](https://github.com/HTC-Open-Source/HTC_U_Ultra) | | | | | ✓ | | | | | | | |
 | [Hero](https://github.com/HTC-Open-Source/Hero) | | | ✓ | | | | | | | | | |
 | [INFOBAR_A02](https://github.com/HTC-Open-Source/INFOBAR_A02) | | | ✓ | | | | | | | | | |
+| [Incredible_S](https://github.com/HTC-Open-Source/Incredible_S) | | ✓ | | | | | | | | | | |
 | [J_Butterfly](https://github.com/HTC-Open-Source/J_Butterfly) | | | ✓ | | | | | | | | | |
+| [J_One](https://github.com/HTC-Open-Source/J_One) | | | ✓ | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | |
