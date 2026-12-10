@@ -121,6 +121,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Legend](https://github.com/HTC-Open-Source/Legend) | ✓ | | | | | | | | | | | | |
 | [Magic](https://github.com/HTC-Open-Source/Magic) | ✓ | | | | | | | | | | | | |
 | [Merge](https://github.com/HTC-Open-Source/Merge) | ✓ | | | | | | | | | | | | |
+| [Nexus_One](https://github.com/HTC-Open-Source/Nexus_One) | | | | | | | | | | | | | |
 | [ONE_SC](https://github.com/HTC-Open-Source/ONE_SC) | | ✓ | | | | | | | | | | | |
 | [One_A9](https://github.com/HTC-Open-Source/One_A9) | | | | | ✓ | | | | | | | | |
 | [One_E9](https://github.com/HTC-Open-Source/One_E9) | | | | | ✓ | | | | | | | | |
