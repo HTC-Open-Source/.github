@@ -91,6 +91,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [EVO_WiMAX](https://github.com/HTC-Open-Source/EVO_WiMAX) | ✓ | | | | | | | | | | | | |
 | [Explorer](https://github.com/HTC-Open-Source/Explorer) | ✓ | | | | | | | | | | | | |
 | [First](https://github.com/HTC-Open-Source/First) | | | | ✓ | | | | | | | | | |
+| [Flyer_4G](https://github.com/HTC-Open-Source/Flyer_4G) | ✓ | | | | | | | | | | | | |
 | [HTC_10](https://github.com/HTC-Open-Source/HTC_10) | | | | | | ✓ | | | | | | | |
 | [HTC_5G_Hub](https://github.com/HTC-Open-Source/HTC_5G_Hub) | | | | | | | | | ✓ | | | | |
 | [HTC_Exodus](https://github.com/HTC-Open-Source/HTC_Exodus) | | | | | | | | ✓ | | | | | |
