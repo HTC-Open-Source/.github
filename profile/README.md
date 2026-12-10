@@ -140,5 +140,6 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [One_remix](https://github.com/HTC-Open-Source/One_remix) | | | | ✓ | | | | | | | | | |
 | [Raider](https://github.com/HTC-Open-Source/Raider) | | ✓ | | | | | | | | | | | |
 | [Rezound](https://github.com/HTC-Open-Source/Rezound) | | ✓ | | | | | | | | | | | |
+| [Rhyme](https://github.com/HTC-Open-Source/Rhyme) | | ✓ | | | | | | | | | | | |
 | [S710d](https://github.com/HTC-Open-Source/S710d) | | ✓ | | | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | | |
