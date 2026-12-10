@@ -129,6 +129,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [One_SV](https://github.com/HTC-Open-Source/One_SV) | | | | ✓ | | | | | | | | | |
 | [One_V](https://github.com/HTC-Open-Source/One_V) | | ✓ | | ✓ | | | | | | | | | |
 | [One_VX](https://github.com/HTC-Open-Source/One_VX) | | ✓ | | ✓ | | | | | | | | | |
+| [One_X](https://github.com/HTC-Open-Source/One_X) | | | ✓ | ✓ | | | | | | | | | |
 | [One_XC](https://github.com/HTC-Open-Source/One_XC) | | ✓ | | | | | | | | | | | |
 | [One_XL](https://github.com/HTC-Open-Source/One_XL) | | | | ✓ | | | | | | | | | |
 | [One_XT](https://github.com/HTC-Open-Source/One_XT) | ✓ | | | | | | | | | | | | |
@@ -139,4 +140,5 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [One_remix](https://github.com/HTC-Open-Source/One_remix) | | | | ✓ | | | | | | | | | |
 | [Raider](https://github.com/HTC-Open-Source/Raider) | | ✓ | | | | | | | | | | | |
 | [Rezound](https://github.com/HTC-Open-Source/Rezound) | | ✓ | | | | | | | | | | | |
+| [S710d](https://github.com/HTC-Open-Source/S710d) | | ✓ | | | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | | |
