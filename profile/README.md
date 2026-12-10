@@ -14,94 +14,96 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 
 ## Repositories
 
-| Repository | 2.6 | 3.0 | 3.4 | 3.10 | 3.18 | 4.4 | 4.9 | 4.14 | 4.19 | 5.4 | 5.10 |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| [Amaze](https://github.com/HTC-Open-Source/Amaze) | ✓ | ✓ | | | | | | | | | |
-| [Aria](https://github.com/HTC-Open-Source/Aria) | ✓ | | | | | | | | | | |
-| [Butterfly](https://github.com/HTC-Open-Source/Butterfly) | | | ✓ | ✓ | | | | | | | |
-| [Butterfly_2](https://github.com/HTC-Open-Source/Butterfly_2) | | | ✓ | | | | | | | | |
-| [Butterfly_3](https://github.com/HTC-Open-Source/Butterfly_3) | | | | ✓ | | | | | | | |
-| [Butterfly_S](https://github.com/HTC-Open-Source/Butterfly_S) | | | ✓ | | | | | | | | |
-| [ChaCha](https://github.com/HTC-Open-Source/ChaCha) | ✓ | | | | | | | | | | |
-| [DROID_Incredible_4G_LTE](https://github.com/HTC-Open-Source/DROID_Incredible_4G_LTE) | | ✓ | | | | | | | | | |
-| [Desire_10](https://github.com/HTC-Open-Source/Desire_10) | | | ✓ | | ✓ | | | | | | |
-| [Desire_10_pro](https://github.com/HTC-Open-Source/Desire_10_pro) | | | | | ✓ | | | | | | |
-| [Desire_200](https://github.com/HTC-Open-Source/Desire_200) | | ✓ | | | | | | | | | |
-| [Desire_20_plus](https://github.com/HTC-Open-Source/Desire_20_plus) | | | | | | | | ✓ | | | |
-| [Desire_20_pro](https://github.com/HTC-Open-Source/Desire_20_pro) | | | | | | | | ✓ | | | |
-| [Desire_210](https://github.com/HTC-Open-Source/Desire_210) | | | | | | | | | | | |
-| [Desire_21_pro_5G](https://github.com/HTC-Open-Source/Desire_21_pro_5G) | | | | | | | | | ✓ | | |
-| [Desire_22_pro](https://github.com/HTC-Open-Source/Desire_22_pro) | | | | | | | | | | ✓ | |
-| [Desire_300](https://github.com/HTC-Open-Source/Desire_300) | | | ✓ | | | | | | | | |
-| [Desire_310](https://github.com/HTC-Open-Source/Desire_310) | | | | | | | | | | | |
-| [Desire_310_dual_sim](https://github.com/HTC-Open-Source/Desire_310_dual_sim) | | | | | | | | | | | |
-| [Desire_316](https://github.com/HTC-Open-Source/Desire_316) | | | ✓ | | | | | | | | |
-| [Desire_326G_dual_sim](https://github.com/HTC-Open-Source/Desire_326G_dual_sim) | | | | ✓ | | | | | | | |
-| [Desire_4G_LTE](https://github.com/HTC-Open-Source/Desire_4G_LTE) | | ✓ | | | | | | | | | |
-| [Desire_500](https://github.com/HTC-Open-Source/Desire_500) | | | ✓ | | | | | | | | |
-| [Desire_510](https://github.com/HTC-Open-Source/Desire_510) | | | ✓ | ✓ | | | | | | | |
-| [Desire_516](https://github.com/HTC-Open-Source/Desire_516) | | | ✓ | | | | | | | | |
-| [Desire_516_dual_sim](https://github.com/HTC-Open-Source/Desire_516_dual_sim) | | | ✓ | | | | | | | | |
-| [Desire_516d](https://github.com/HTC-Open-Source/Desire_516d) | | | ✓ | | | | | | | | |
-| [Desire_516t](https://github.com/HTC-Open-Source/Desire_516t) | | | | | | | | | | | |
-| [Desire_516w](https://github.com/HTC-Open-Source/Desire_516w) | | | ✓ | | | | | | | | |
-| [Desire_526](https://github.com/HTC-Open-Source/Desire_526) | | | | ✓ | | | | | | | |
-| [Desire_530](https://github.com/HTC-Open-Source/Desire_530) | | | | ✓ | | | | | | | |
-| [Desire_600](https://github.com/HTC-Open-Source/Desire_600) | | | ✓ | | | | | | | | |
-| [Desire_601](https://github.com/HTC-Open-Source/Desire_601) | | | ✓ | | | | | | | | |
-| [Desire_610](https://github.com/HTC-Open-Source/Desire_610) | | | ✓ | | | | | | | | |
-| [Desire_616](https://github.com/HTC-Open-Source/Desire_616) | | | ✓ | | | | | | | | |
-| [Desire_620](https://github.com/HTC-Open-Source/Desire_620) | | | | ✓ | | | | | | | |
-| [Desire_626](https://github.com/HTC-Open-Source/Desire_626) | | | | ✓ | | | | | | | |
-| [Desire_626s](https://github.com/HTC-Open-Source/Desire_626s) | | | | ✓ | | | | | | | |
-| [Desire_700_Dual_Sim](https://github.com/HTC-Open-Source/Desire_700_Dual_Sim) | | | ✓ | | | | | | | | |
-| [Desire_816](https://github.com/HTC-Open-Source/Desire_816) | | | ✓ | | | | | | | | |
-| [Desire_816_dual_sim](https://github.com/HTC-Open-Source/Desire_816_dual_sim) | | | ✓ | | | | | | | | |
-| [Desire_820](https://github.com/HTC-Open-Source/Desire_820) | | | | ✓ | | | | | | | |
-| [Desire_820_dual_sim](https://github.com/HTC-Open-Source/Desire_820_dual_sim) | | | | ✓ | | | | | | | |
-| [Desire_820_mini_dual_sim](https://github.com/HTC-Open-Source/Desire_820_mini_dual_sim) | | | | ✓ | | | | | | | |
-| [Desire_825](https://github.com/HTC-Open-Source/Desire_825) | | | ✓ | | | | | | | | |
-| [Desire_826_Dual_Sim](https://github.com/HTC-Open-Source/Desire_826_Dual_Sim) | | | | ✓ | | | | | | | |
-| [Desire_830_dual_sim](https://github.com/HTC-Open-Source/Desire_830_dual_sim) | | | | ✓ | | | | | | | |
-| [Desire_C](https://github.com/HTC-Open-Source/Desire_C) | | ✓ | ✓ | | | | | | | | |
-| [Desire_Eye](https://github.com/HTC-Open-Source/Desire_Eye) | | | ✓ | | | | | | | | |
-| [Desire_HD](https://github.com/HTC-Open-Source/Desire_HD) | ✓ | | | | | | | | | | |
-| [Desire_S](https://github.com/HTC-Open-Source/Desire_S) | ✓ | ✓ | | | | | | | | | |
-| [Desire_SV](https://github.com/HTC-Open-Source/Desire_SV) | | ✓ | | | | | | | | | |
-| [Desire_U](https://github.com/HTC-Open-Source/Desire_U) | | ✓ | | | | | | | | | |
-| [Desire_V](https://github.com/HTC-Open-Source/Desire_V) | | ✓ | | | | | | | | | |
-| [Desire_VC](https://github.com/HTC-Open-Source/Desire_VC) | | ✓ | | | | | | | | | |
-| [Desire_X](https://github.com/HTC-Open-Source/Desire_X) | | | ✓ | | | | | | | | |
-| [Desire_Z](https://github.com/HTC-Open-Source/Desire_Z) | ✓ | | | | | | | | | | |
-| [Dream](https://github.com/HTC-Open-Source/Dream) | ✓ | | | | | | | | | | |
-| [Droid_DNA](https://github.com/HTC-Open-Source/Droid_DNA) | | | ✓ | | | | | | | | |
-| [Droid_Eris](https://github.com/HTC-Open-Source/Droid_Eris) | ✓ | | | | | | | | | | |
-| [Droid_Incredible](https://github.com/HTC-Open-Source/Droid_Incredible) | ✓ | ✓ | | | | | | | | | |
-| [Droid_Incredible_2](https://github.com/HTC-Open-Source/Droid_Incredible_2) | ✓ | | | | | | | | | | |
-| [E1](https://github.com/HTC-Open-Source/E1) | | ✓ | | | | | | | | | |
-| [E9_plus_dual_sim](https://github.com/HTC-Open-Source/E9_plus_dual_sim) | | | | ✓ | | | | | | | |
-| [EVO_3D](https://github.com/HTC-Open-Source/EVO_3D) | | ✓ | | | | | | | | | |
-| [EVO_4G](https://github.com/HTC-Open-Source/EVO_4G) | ✓ | ✓ | ✓ | | | | | | | | |
-| [EVO_4G_LTE](https://github.com/HTC-Open-Source/EVO_4G_LTE) | | ✓ | ✓ | | | | | | | | |
-| [EVO_4G_plus](https://github.com/HTC-Open-Source/EVO_4G_plus) | ✓ | ✓ | | | | | | | | | |
-| [EVO_Design_4G](https://github.com/HTC-Open-Source/EVO_Design_4G) | ✓ | ✓ | | | | | | | | | |
-| [EVO_Shift_4G](https://github.com/HTC-Open-Source/EVO_Shift_4G) | ✓ | | | | | | | | | | |
-| [EVO_V_4G](https://github.com/HTC-Open-Source/EVO_V_4G) | | ✓ | | | | | | | | | |
-| [EVO_View_4G](https://github.com/HTC-Open-Source/EVO_View_4G) | ✓ | | | | | | | | | | |
-| [EVO_WiMAX](https://github.com/HTC-Open-Source/EVO_WiMAX) | ✓ | | | | | | | | | | |
-| [Explorer](https://github.com/HTC-Open-Source/Explorer) | ✓ | | | | | | | | | | |
-| [First](https://github.com/HTC-Open-Source/First) | | | ✓ | | | | | | | | |
-| [HTC_10](https://github.com/HTC-Open-Source/HTC_10) | | | | | ✓ | | | | | | |
-| [HTC_5G_Hub](https://github.com/HTC-Open-Source/HTC_5G_Hub) | | | | | | | | ✓ | | | |
-| [HTC_Exodus](https://github.com/HTC-Open-Source/HTC_Exodus) | | | | | | | ✓ | | | | |
-| [HTC_U11](https://github.com/HTC-Open-Source/HTC_U11) | | | | | | ✓ | | | | | |
-| [HTC_U11_EYEs](https://github.com/HTC-Open-Source/HTC_U11_EYEs) | | | | | | ✓ | | | | | |
-| [HTC_U11_life](https://github.com/HTC-Open-Source/HTC_U11_life) | | | | | | ✓ | | | | | |
-| [HTC_U11_plus](https://github.com/HTC-Open-Source/HTC_U11_plus) | | | | | | ✓ | | | | | |
-| [HTC_U12_plus](https://github.com/HTC-Open-Source/HTC_U12_plus) | | | | | | | ✓ | | | | |
-| [HTC_U20_5G](https://github.com/HTC-Open-Source/HTC_U20_5G) | | | | | | | | | ✓ | | |
-| [HTC_U23](https://github.com/HTC-Open-Source/HTC_U23) · [device trees](https://github.com/HTC-Open-Source/HTC_U23-devicetrees) | | | | | | | | | | | ✓ |
-| [HTC_U23_pro](https://github.com/HTC-Open-Source/HTC_U23_pro) · [device trees](https://github.com/HTC-Open-Source/HTC_U23_pro-devicetrees) | | | | | | | | | | | ✓ |
-| [HTC_U_Play](https://github.com/HTC-Open-Source/HTC_U_Play) | | | | | ✓ | | | | | | |
-| [Hero](https://github.com/HTC-Open-Source/Hero) | | | ✓ | | | | | | | | |
-| [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | |
+| Repository | 2.6 | 3.0 | 3.4 | 3.10 | 3.18 | 4.4 | 4.9 | 4.14 | 4.19 | 5.4 | 5.10 | 5.15 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| [Amaze](https://github.com/HTC-Open-Source/Amaze) | ✓ | ✓ | | | | | | | | | | |
+| [Aria](https://github.com/HTC-Open-Source/Aria) | ✓ | | | | | | | | | | | |
+| [Butterfly](https://github.com/HTC-Open-Source/Butterfly) | | | ✓ | ✓ | | | | | | | | |
+| [Butterfly_2](https://github.com/HTC-Open-Source/Butterfly_2) | | | ✓ | | | | | | | | | |
+| [Butterfly_3](https://github.com/HTC-Open-Source/Butterfly_3) | | | | ✓ | | | | | | | | |
+| [Butterfly_S](https://github.com/HTC-Open-Source/Butterfly_S) | | | ✓ | | | | | | | | | |
+| [ChaCha](https://github.com/HTC-Open-Source/ChaCha) | ✓ | | | | | | | | | | | |
+| [DROID_Incredible_4G_LTE](https://github.com/HTC-Open-Source/DROID_Incredible_4G_LTE) | | ✓ | | | | | | | | | | |
+| [Desire_10](https://github.com/HTC-Open-Source/Desire_10) | | | ✓ | | ✓ | | | | | | | |
+| [Desire_10_pro](https://github.com/HTC-Open-Source/Desire_10_pro) | | | | | ✓ | | | | | | | |
+| [Desire_200](https://github.com/HTC-Open-Source/Desire_200) | | ✓ | | | | | | | | | | |
+| [Desire_20_plus](https://github.com/HTC-Open-Source/Desire_20_plus) | | | | | | | | ✓ | | | | |
+| [Desire_20_pro](https://github.com/HTC-Open-Source/Desire_20_pro) | | | | | | | | ✓ | | | | |
+| [Desire_210](https://github.com/HTC-Open-Source/Desire_210) | | | | | | | | | | | | |
+| [Desire_21_pro_5G](https://github.com/HTC-Open-Source/Desire_21_pro_5G) | | | | | | | | | ✓ | | | |
+| [Desire_22_pro](https://github.com/HTC-Open-Source/Desire_22_pro) | | | | | | | | | | ✓ | | |
+| [Desire_300](https://github.com/HTC-Open-Source/Desire_300) | | | ✓ | | | | | | | | | |
+| [Desire_310](https://github.com/HTC-Open-Source/Desire_310) | | | | | | | | | | | | |
+| [Desire_310_dual_sim](https://github.com/HTC-Open-Source/Desire_310_dual_sim) | | | | | | | | | | | | |
+| [Desire_316](https://github.com/HTC-Open-Source/Desire_316) | | | ✓ | | | | | | | | | |
+| [Desire_326G_dual_sim](https://github.com/HTC-Open-Source/Desire_326G_dual_sim) | | | | ✓ | | | | | | | | |
+| [Desire_4G_LTE](https://github.com/HTC-Open-Source/Desire_4G_LTE) | | ✓ | | | | | | | | | | |
+| [Desire_500](https://github.com/HTC-Open-Source/Desire_500) | | | ✓ | | | | | | | | | |
+| [Desire_510](https://github.com/HTC-Open-Source/Desire_510) | | | ✓ | ✓ | | | | | | | | |
+| [Desire_516](https://github.com/HTC-Open-Source/Desire_516) | | | ✓ | | | | | | | | | |
+| [Desire_516_dual_sim](https://github.com/HTC-Open-Source/Desire_516_dual_sim) | | | ✓ | | | | | | | | | |
+| [Desire_516d](https://github.com/HTC-Open-Source/Desire_516d) | | | ✓ | | | | | | | | | |
+| [Desire_516t](https://github.com/HTC-Open-Source/Desire_516t) | | | | | | | | | | | | |
+| [Desire_516w](https://github.com/HTC-Open-Source/Desire_516w) | | | ✓ | | | | | | | | | |
+| [Desire_526](https://github.com/HTC-Open-Source/Desire_526) | | | | ✓ | | | | | | | | |
+| [Desire_530](https://github.com/HTC-Open-Source/Desire_530) | | | | ✓ | | | | | | | | |
+| [Desire_600](https://github.com/HTC-Open-Source/Desire_600) | | | ✓ | | | | | | | | | |
+| [Desire_601](https://github.com/HTC-Open-Source/Desire_601) | | | ✓ | | | | | | | | | |
+| [Desire_610](https://github.com/HTC-Open-Source/Desire_610) | | | ✓ | | | | | | | | | |
+| [Desire_616](https://github.com/HTC-Open-Source/Desire_616) | | | ✓ | | | | | | | | | |
+| [Desire_620](https://github.com/HTC-Open-Source/Desire_620) | | | | ✓ | | | | | | | | |
+| [Desire_626](https://github.com/HTC-Open-Source/Desire_626) | | | | ✓ | | | | | | | | |
+| [Desire_626s](https://github.com/HTC-Open-Source/Desire_626s) | | | | ✓ | | | | | | | | |
+| [Desire_700_Dual_Sim](https://github.com/HTC-Open-Source/Desire_700_Dual_Sim) | | | ✓ | | | | | | | | | |
+| [Desire_816](https://github.com/HTC-Open-Source/Desire_816) | | | ✓ | | | | | | | | | |
+| [Desire_816_dual_sim](https://github.com/HTC-Open-Source/Desire_816_dual_sim) | | | ✓ | | | | | | | | | |
+| [Desire_820](https://github.com/HTC-Open-Source/Desire_820) | | | | ✓ | | | | | | | | |
+| [Desire_820_dual_sim](https://github.com/HTC-Open-Source/Desire_820_dual_sim) | | | | ✓ | | | | | | | | |
+| [Desire_820_mini_dual_sim](https://github.com/HTC-Open-Source/Desire_820_mini_dual_sim) | | | | ✓ | | | | | | | | |
+| [Desire_825](https://github.com/HTC-Open-Source/Desire_825) | | | ✓ | | | | | | | | | |
+| [Desire_826_Dual_Sim](https://github.com/HTC-Open-Source/Desire_826_Dual_Sim) | | | | ✓ | | | | | | | | |
+| [Desire_830_dual_sim](https://github.com/HTC-Open-Source/Desire_830_dual_sim) | | | | ✓ | | | | | | | | |
+| [Desire_C](https://github.com/HTC-Open-Source/Desire_C) | | ✓ | ✓ | | | | | | | | | |
+| [Desire_Eye](https://github.com/HTC-Open-Source/Desire_Eye) | | | ✓ | | | | | | | | | |
+| [Desire_HD](https://github.com/HTC-Open-Source/Desire_HD) | ✓ | | | | | | | | | | | |
+| [Desire_S](https://github.com/HTC-Open-Source/Desire_S) | ✓ | ✓ | | | | | | | | | | |
+| [Desire_SV](https://github.com/HTC-Open-Source/Desire_SV) | | ✓ | | | | | | | | | | |
+| [Desire_U](https://github.com/HTC-Open-Source/Desire_U) | | ✓ | | | | | | | | | | |
+| [Desire_V](https://github.com/HTC-Open-Source/Desire_V) | | ✓ | | | | | | | | | | |
+| [Desire_VC](https://github.com/HTC-Open-Source/Desire_VC) | | ✓ | | | | | | | | | | |
+| [Desire_X](https://github.com/HTC-Open-Source/Desire_X) | | | ✓ | | | | | | | | | |
+| [Desire_Z](https://github.com/HTC-Open-Source/Desire_Z) | ✓ | | | | | | | | | | | |
+| [Dream](https://github.com/HTC-Open-Source/Dream) | ✓ | | | | | | | | | | | |
+| [Droid_DNA](https://github.com/HTC-Open-Source/Droid_DNA) | | | ✓ | | | | | | | | | |
+| [Droid_Eris](https://github.com/HTC-Open-Source/Droid_Eris) | ✓ | | | | | | | | | | | |
+| [Droid_Incredible](https://github.com/HTC-Open-Source/Droid_Incredible) | ✓ | ✓ | | | | | | | | | | |
+| [Droid_Incredible_2](https://github.com/HTC-Open-Source/Droid_Incredible_2) | ✓ | | | | | | | | | | | |
+| [E1](https://github.com/HTC-Open-Source/E1) | | ✓ | | | | | | | | | | |
+| [E9_plus_dual_sim](https://github.com/HTC-Open-Source/E9_plus_dual_sim) | | | | ✓ | | | | | | | | |
+| [EVO_3D](https://github.com/HTC-Open-Source/EVO_3D) | | ✓ | | | | | | | | | | |
+| [EVO_4G](https://github.com/HTC-Open-Source/EVO_4G) | ✓ | ✓ | ✓ | | | | | | | | | |
+| [EVO_4G_LTE](https://github.com/HTC-Open-Source/EVO_4G_LTE) | | ✓ | ✓ | | | | | | | | | |
+| [EVO_4G_plus](https://github.com/HTC-Open-Source/EVO_4G_plus) | ✓ | ✓ | | | | | | | | | | |
+| [EVO_Design_4G](https://github.com/HTC-Open-Source/EVO_Design_4G) | ✓ | ✓ | | | | | | | | | | |
+| [EVO_Shift_4G](https://github.com/HTC-Open-Source/EVO_Shift_4G) | ✓ | | | | | | | | | | | |
+| [EVO_V_4G](https://github.com/HTC-Open-Source/EVO_V_4G) | | ✓ | | | | | | | | | | |
+| [EVO_View_4G](https://github.com/HTC-Open-Source/EVO_View_4G) | ✓ | | | | | | | | | | | |
+| [EVO_WiMAX](https://github.com/HTC-Open-Source/EVO_WiMAX) | ✓ | | | | | | | | | | | |
+| [Explorer](https://github.com/HTC-Open-Source/Explorer) | ✓ | | | | | | | | | | | |
+| [First](https://github.com/HTC-Open-Source/First) | | | ✓ | | | | | | | | | |
+| [HTC_10](https://github.com/HTC-Open-Source/HTC_10) | | | | | ✓ | | | | | | | |
+| [HTC_5G_Hub](https://github.com/HTC-Open-Source/HTC_5G_Hub) | | | | | | | | ✓ | | | | |
+| [HTC_Exodus](https://github.com/HTC-Open-Source/HTC_Exodus) | | | | | | | ✓ | | | | | |
+| [HTC_U11](https://github.com/HTC-Open-Source/HTC_U11) | | | | | | ✓ | | | | | | |
+| [HTC_U11_EYEs](https://github.com/HTC-Open-Source/HTC_U11_EYEs) | | | | | | ✓ | | | | | | |
+| [HTC_U11_life](https://github.com/HTC-Open-Source/HTC_U11_life) | | | | | | ✓ | | | | | | |
+| [HTC_U11_plus](https://github.com/HTC-Open-Source/HTC_U11_plus) | | | | | | ✓ | | | | | | |
+| [HTC_U12_plus](https://github.com/HTC-Open-Source/HTC_U12_plus) | | | | | | | ✓ | | | | | |
+| [HTC_U20_5G](https://github.com/HTC-Open-Source/HTC_U20_5G) | | | | | | | | | ✓ | | | |
+| [HTC_U23](https://github.com/HTC-Open-Source/HTC_U23) · [device trees](https://github.com/HTC-Open-Source/HTC_U23-devicetrees) | | | | | | | | | | | ✓ | |
+| [HTC_U23_pro](https://github.com/HTC-Open-Source/HTC_U23_pro) · [device trees](https://github.com/HTC-Open-Source/HTC_U23_pro-devicetrees) | | | | | | | | | | | ✓ | |
+| [HTC_U24_pro](https://github.com/HTC-Open-Source/HTC_U24_pro) · [device trees](https://github.com/HTC-Open-Source/HTC_U24_pro-devicetrees) | | | | | | | | | | | | ✓ |
+| [HTC_U_Play](https://github.com/HTC-Open-Source/HTC_U_Play) | | | | | ✓ | | | | | | | |
+| [HTC_U_Ultra](https://github.com/HTC-Open-Source/HTC_U_Ultra) | | | | | ✓ | | | | | | | |
+| [Hero](https://github.com/HTC-Open-Source/Hero) | | | ✓ | | | | | | | | | |
+| [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | |
