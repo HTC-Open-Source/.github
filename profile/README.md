@@ -94,6 +94,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [HTC_10](https://github.com/HTC-Open-Source/HTC_10) | | | | | ✓ | | | | | | |
 | [HTC_5G_Hub](https://github.com/HTC-Open-Source/HTC_5G_Hub) | | | | | | | | ✓ | | | |
 | [HTC_Exodus](https://github.com/HTC-Open-Source/HTC_Exodus) | | | | | | | ✓ | | | | |
+| [HTC_U11](https://github.com/HTC-Open-Source/HTC_U11) | | | | | | ✓ | | | | | |
 | [HTC_U11_EYEs](https://github.com/HTC-Open-Source/HTC_U11_EYEs) | | | | | | ✓ | | | | | |
 | [HTC_U11_life](https://github.com/HTC-Open-Source/HTC_U11_life) | | | | | | ✓ | | | | | |
 | [HTC_U11_plus](https://github.com/HTC-Open-Source/HTC_U11_plus) | | | | | | ✓ | | | | | |
