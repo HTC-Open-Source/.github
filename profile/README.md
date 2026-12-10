@@ -148,5 +148,6 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Thunderbolt](https://github.com/HTC-Open-Source/Thunderbolt) | | ✓ | | | | | | | | | | | |
 | [VIVE_Focus](https://github.com/HTC-Open-Source/VIVE_Focus) | | | | | | | ✓ | | | | | | |
 | [VIVE_Focus_Plus](https://github.com/HTC-Open-Source/VIVE_Focus_Plus) | | | | | | | ✓ | | | | | | |
+| [Vivid](https://github.com/HTC-Open-Source/Vivid) | | ✓ | | | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | | |
 | [X920e_China](https://github.com/HTC-Open-Source/X920e_China) | | | | ✓ | | | | | | | | | |
