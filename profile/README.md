@@ -142,6 +142,9 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Rezound](https://github.com/HTC-Open-Source/Rezound) | | ✓ | | | | | | | | | | | |
 | [Rhyme](https://github.com/HTC-Open-Source/Rhyme) | | ✓ | | | | | | | | | | | |
 | [S710d](https://github.com/HTC-Open-Source/S710d) | | ✓ | | | | | | | | | | | |
+| [Sensation](https://github.com/HTC-Open-Source/Sensation) | | ✓ | | | | | | | | | | | |
 | [Sensation_XE](https://github.com/HTC-Open-Source/Sensation_XE) | | ✓ | | | | | | | | | | | |
+| [Sensation_XL](https://github.com/HTC-Open-Source/Sensation_XL) | | ✓ | | | | | | | | | | | |
 | [Thunderbolt](https://github.com/HTC-Open-Source/Thunderbolt) | | ✓ | | | | | | | | | | | |
+| [VIVE_Focus_Plus](https://github.com/HTC-Open-Source/VIVE_Focus_Plus) | | | | | | | ✓ | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | | |
