@@ -157,7 +157,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Sensation_XE](https://github.com/HTC-Open-Source/Sensation_XE) | ✓ | ✓ | | | | | | | | | | | |
 | [Sensation_XL](https://github.com/HTC-Open-Source/Sensation_XL) | | ✓ | | | | | | | | | | | |
 | [Tattoo](https://github.com/HTC-Open-Source/Tattoo) | | | | | | | | | | | | | |
-| [Thunderbolt](https://github.com/HTC-Open-Source/Thunderbolt) | | ✓ | | | | | | | | | | | |
+| [Thunderbolt](https://github.com/HTC-Open-Source/Thunderbolt) | ✓ | ✓ | | | | | | | | | | | |
 | [VIVE_Focus](https://github.com/HTC-Open-Source/VIVE_Focus) | | | | | | | ✓ | | | | | | |
 | [VIVE_Focus_Plus](https://github.com/HTC-Open-Source/VIVE_Focus_Plus) | | | | | | | ✓ | | | | | | |
 | [Vivid](https://github.com/HTC-Open-Source/Vivid) | | ✓ | | | | | | | | | | | |
