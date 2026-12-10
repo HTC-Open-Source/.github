@@ -117,4 +117,5 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [One_M7](https://github.com/HTC-Open-Source/One_M7) | | | ✓ | | | | | | | | | |
 | [One_M7_802W](https://github.com/HTC-Open-Source/One_M7_802W) | | | ✓ | | | | | | | | | |
 | [One_M8](https://github.com/HTC-Open-Source/One_M8) | | | ✓ | ✓ | | | | | | | | |
+| [One_M8_Ace](https://github.com/HTC-Open-Source/One_M8_Ace) | | | ✓ | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | |
