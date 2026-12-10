@@ -125,9 +125,12 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [One_M8s](https://github.com/HTC-Open-Source/One_M8s) | | | | ✓ | | | | | | | | |
 | [One_M9](https://github.com/HTC-Open-Source/One_M9) | | | | ✓ | | | | | | | | |
 | [One_M9_plus](https://github.com/HTC-Open-Source/One_M9_plus) | | | | ✓ | | | | | | | | |
+| [One_S](https://github.com/HTC-Open-Source/One_S) | | ✓ | ✓ | | | | | | | | | |
 | [One_SV](https://github.com/HTC-Open-Source/One_SV) | | | ✓ | | | | | | | | | |
+| [One_V](https://github.com/HTC-Open-Source/One_V) | | ✓ | ✓ | | | | | | | | | |
 | [One_VX](https://github.com/HTC-Open-Source/One_VX) | | ✓ | ✓ | | | | | | | | | |
 | [One_max](https://github.com/HTC-Open-Source/One_max) | | | ✓ | | | | | | | | | |
 | [One_mini](https://github.com/HTC-Open-Source/One_mini) | | | ✓ | | | | | | | | | |
+| [One_mini_2](https://github.com/HTC-Open-Source/One_mini_2) | | | ✓ | | | | | | | | | |
 | [One_remix](https://github.com/HTC-Open-Source/One_remix) | | | ✓ | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | |
