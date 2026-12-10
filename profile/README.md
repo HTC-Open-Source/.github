@@ -114,4 +114,5 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [One_A9](https://github.com/HTC-Open-Source/One_A9) | | | | ✓ | | | | | | | | |
 | [One_E9](https://github.com/HTC-Open-Source/One_E9) | | | | ✓ | | | | | | | | |
 | [One_Google_Play_edition](https://github.com/HTC-Open-Source/One_Google_Play_edition) | | | ✓ | | | | | | | | | |
+| [One_M7](https://github.com/HTC-Open-Source/One_M7) | | | ✓ | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | |
