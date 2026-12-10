@@ -92,4 +92,5 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Explorer](https://github.com/HTC-Open-Source/Explorer) | ✓ | | | | | | | | |
 | [First](https://github.com/HTC-Open-Source/First) | | | ✓ | | | | | | |
 | [HTC_U23](https://github.com/HTC-Open-Source/HTC_U23) · [device trees](https://github.com/HTC-Open-Source/HTC_U23-devicetrees) | | | | | | | | | ✓ |
+| [Hero](https://github.com/HTC-Open-Source/Hero) | | | ✓ | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | |
