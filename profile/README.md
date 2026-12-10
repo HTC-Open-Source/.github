@@ -162,3 +162,5 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | | |
 | [X920e_China](https://github.com/HTC-Open-Source/X920e_China) | | | | ✓ | | | | | | | | | |
 | [myTouch_3G](https://github.com/HTC-Open-Source/myTouch_3G) | ✓ | | | | | | | | | | | | |
+| [myTouch_3G_Slide](https://github.com/HTC-Open-Source/myTouch_3G_Slide) | ✓ | | | | | | | | | | | | |
+| [myTouch_4G_Slide](https://github.com/HTC-Open-Source/myTouch_4G_Slide) | ✓ | | | | | | | | | | | | |
