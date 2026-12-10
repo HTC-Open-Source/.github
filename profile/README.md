@@ -114,11 +114,13 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [INFOBAR_A02](https://github.com/HTC-Open-Source/INFOBAR_A02) | | | | ✓ | | | | | | | | | |
 | [Incredible_S](https://github.com/HTC-Open-Source/Incredible_S) | ✓ | ✓ | | | | | | | | | | | |
 | [Inspire_4G](https://github.com/HTC-Open-Source/Inspire_4G) | ✓ | | | | | | | | | | | | |
-| [J](https://github.com/HTC-Open-Source/J) | | ✓ | | ✓ | | | | | | | | | |
+| [J](https://github.com/HTC-Open-Source/J) | ✓ | ✓ | | ✓ | | | | | | | | | |
 | [J_Butterfly](https://github.com/HTC-Open-Source/J_Butterfly) | | | | ✓ | | | | | | | | | |
 | [J_One](https://github.com/HTC-Open-Source/J_One) | | | | ✓ | | | | | | | | | |
 | [Jetstream](https://github.com/HTC-Open-Source/Jetstream) | ✓ | | | | | | | | | | | | |
+| [Legend](https://github.com/HTC-Open-Source/Legend) | ✓ | | | | | | | | | | | | |
 | [Magic](https://github.com/HTC-Open-Source/Magic) | ✓ | | | | | | | | | | | | |
+| [Merge](https://github.com/HTC-Open-Source/Merge) | ✓ | | | | | | | | | | | | |
 | [ONE_SC](https://github.com/HTC-Open-Source/ONE_SC) | | ✓ | | | | | | | | | | | |
 | [One_A9](https://github.com/HTC-Open-Source/One_A9) | | | | | ✓ | | | | | | | | |
 | [One_E9](https://github.com/HTC-Open-Source/One_E9) | | | | | ✓ | | | | | | | | |
@@ -159,3 +161,4 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Vivid](https://github.com/HTC-Open-Source/Vivid) | | ✓ | | | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | | |
 | [X920e_China](https://github.com/HTC-Open-Source/X920e_China) | | | | ✓ | | | | | | | | | |
+| [myTouch_3G](https://github.com/HTC-Open-Source/myTouch_3G) | ✓ | | | | | | | | | | | | |
