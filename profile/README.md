@@ -71,7 +71,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Desire_U](https://github.com/HTC-Open-Source/Desire_U) | | ✓ | | | | | | | |
 | [Desire_V](https://github.com/HTC-Open-Source/Desire_V) | | ✓ | | | | | | | |
 | [Desire_VC](https://github.com/HTC-Open-Source/Desire_VC) | | ✓ | | | | | | | |
-| [Desire_X](https://github.com/HTC-Open-Source/Desire_X) | | | | | | | | | |
+| [Desire_X](https://github.com/HTC-Open-Source/Desire_X) | | | ✓ | | | | | | |
 | [Desire_Z](https://github.com/HTC-Open-Source/Desire_Z) | ✓ | | | | | | | | |
 | [Dream](https://github.com/HTC-Open-Source/Dream) | ✓ | | | | | | | | |
 | [Droid_DNA](https://github.com/HTC-Open-Source/Droid_DNA) | | | ✓ | | | | | | |
