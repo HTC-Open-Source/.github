@@ -24,7 +24,6 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Butterfly_S](https://github.com/HTC-Open-Source/Butterfly_S) | | | ✓ | | | | | | |
 | [ChaCha](https://github.com/HTC-Open-Source/ChaCha) | ✓ | | | | | | | | |
 | [DROID_Incredible_4G_LTE](https://github.com/HTC-Open-Source/DROID_Incredible_4G_LTE) | | ✓ | | | | | | | |
-| [Desire](https://github.com/HTC-Open-Source/Desire) | | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | |
 | [Desire_10](https://github.com/HTC-Open-Source/Desire_10) | | | ✓ | | ✓ | | | | |
 | [Desire_10_pro](https://github.com/HTC-Open-Source/Desire_10_pro) | | | | | ✓ | | | | |
 | [Desire_200](https://github.com/HTC-Open-Source/Desire_200) | | ✓ | | | | | | | |
