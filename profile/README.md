@@ -63,6 +63,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Desire_825](https://github.com/HTC-Open-Source/Desire_825) | | | ✓ | | | | | | |
 | [Desire_826_Dual_Sim](https://github.com/HTC-Open-Source/Desire_826_Dual_Sim) | | | | ✓ | | | | | |
 | [Desire_830_dual_sim](https://github.com/HTC-Open-Source/Desire_830_dual_sim) | | | | ✓ | | | | | |
+| [Desire_C](https://github.com/HTC-Open-Source/Desire_C) | | ✓ | ✓ | | | | | | |
 | [Desire_Eye](https://github.com/HTC-Open-Source/Desire_Eye) | | | ✓ | | | | | | |
 | [Desire_HD](https://github.com/HTC-Open-Source/Desire_HD) | ✓ | | | | | | | | |
 | [Desire_S](https://github.com/HTC-Open-Source/Desire_S) | ✓ | ✓ | | | | | | | |
