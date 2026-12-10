@@ -98,6 +98,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [HTC_U11_EYEs](https://github.com/HTC-Open-Source/HTC_U11_EYEs) | | | | | | ✓ | | | | | |
 | [HTC_U11_life](https://github.com/HTC-Open-Source/HTC_U11_life) | | | | | | ✓ | | | | | |
 | [HTC_U11_plus](https://github.com/HTC-Open-Source/HTC_U11_plus) | | | | | | ✓ | | | | | |
+| [HTC_U12_plus](https://github.com/HTC-Open-Source/HTC_U12_plus) | | | | | | | ✓ | | | | |
 | [HTC_U20_5G](https://github.com/HTC-Open-Source/HTC_U20_5G) | | | | | | | | | ✓ | | |
 | [HTC_U23](https://github.com/HTC-Open-Source/HTC_U23) · [device trees](https://github.com/HTC-Open-Source/HTC_U23-devicetrees) | | | | | | | | | | | ✓ |
 | [HTC_U23_pro](https://github.com/HTC-Open-Source/HTC_U23_pro) · [device trees](https://github.com/HTC-Open-Source/HTC_U23_pro-devicetrees) | | | | | | | | | | | ✓ |
