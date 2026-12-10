@@ -90,5 +90,6 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [EVO_View_4G](https://github.com/HTC-Open-Source/EVO_View_4G) | ✓ | | | | | | | | |
 | [EVO_WiMAX](https://github.com/HTC-Open-Source/EVO_WiMAX) | ✓ | | | | | | | | |
 | [Explorer](https://github.com/HTC-Open-Source/Explorer) | ✓ | | | | | | | | |
+| [First](https://github.com/HTC-Open-Source/First) | | | ✓ | | | | | | |
 | [HTC_U23](https://github.com/HTC-Open-Source/HTC_U23) · [device trees](https://github.com/HTC-Open-Source/HTC_U23-devicetrees) | | | | | | | | | ✓ |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | |
