@@ -142,4 +142,6 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Rezound](https://github.com/HTC-Open-Source/Rezound) | | ✓ | | | | | | | | | | | |
 | [Rhyme](https://github.com/HTC-Open-Source/Rhyme) | | ✓ | | | | | | | | | | | |
 | [S710d](https://github.com/HTC-Open-Source/S710d) | | ✓ | | | | | | | | | | | |
+| [Sensation_XE](https://github.com/HTC-Open-Source/Sensation_XE) | | ✓ | | | | | | | | | | | |
+| [Thunderbolt](https://github.com/HTC-Open-Source/Thunderbolt) | | ✓ | | | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | | |
