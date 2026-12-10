@@ -92,6 +92,8 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Explorer](https://github.com/HTC-Open-Source/Explorer) | ✓ | | | | | | | | | | | | |
 | [First](https://github.com/HTC-Open-Source/First) | | | | ✓ | | | | | | | | | |
 | [Flyer_4G](https://github.com/HTC-Open-Source/Flyer_4G) | ✓ | | | | | | | | | | | | |
+| [G2](https://github.com/HTC-Open-Source/G2) | ✓ | | | | | | | | | | | | |
+| [Gratia](https://github.com/HTC-Open-Source/Gratia) | ✓ | | | | | | | | | | | | |
 | [HTC_10](https://github.com/HTC-Open-Source/HTC_10) | | | | | | ✓ | | | | | | | |
 | [HTC_5G_Hub](https://github.com/HTC-Open-Source/HTC_5G_Hub) | | | | | | | | | ✓ | | | | |
 | [HTC_Exodus](https://github.com/HTC-Open-Source/HTC_Exodus) | | | | | | | | ✓ | | | | | |
@@ -107,6 +109,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [HTC_U_Play](https://github.com/HTC-Open-Source/HTC_U_Play) | | | | | | ✓ | | | | | | | |
 | [HTC_U_Ultra](https://github.com/HTC-Open-Source/HTC_U_Ultra) | | | | | | ✓ | | | | | | | |
 | [Hero](https://github.com/HTC-Open-Source/Hero) | | | | ✓ | | | | | | | | | |
+| [Hero_S](https://github.com/HTC-Open-Source/Hero_S) | ✓ | | | | | | | | | | | | |
 | [INFOBAR_A02](https://github.com/HTC-Open-Source/INFOBAR_A02) | | | | ✓ | | | | | | | | | |
 | [Incredible_S](https://github.com/HTC-Open-Source/Incredible_S) | | ✓ | | | | | | | | | | | |
 | [J](https://github.com/HTC-Open-Source/J) | | ✓ | | ✓ | | | | | | | | | |
