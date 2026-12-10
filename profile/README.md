@@ -122,4 +122,6 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [One_M8_Google_Play_edition](https://github.com/HTC-Open-Source/One_M8_Google_Play_edition) | | | ✓ | | | | | | | | | |
 | [One_M8_dual_sim](https://github.com/HTC-Open-Source/One_M8_dual_sim) | | | ✓ | | | | | | | | | |
 | [One_M8s](https://github.com/HTC-Open-Source/One_M8s) | | | | ✓ | | | | | | | | |
+| [One_M9_plus](https://github.com/HTC-Open-Source/One_M9_plus) | | | | ✓ | | | | | | | | |
+| [One_max](https://github.com/HTC-Open-Source/One_max) | | | ✓ | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | |
