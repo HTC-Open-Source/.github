@@ -111,6 +111,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [J](https://github.com/HTC-Open-Source/J) | | ✓ | ✓ | | | | | | | | | |
 | [J_Butterfly](https://github.com/HTC-Open-Source/J_Butterfly) | | | ✓ | | | | | | | | | |
 | [J_One](https://github.com/HTC-Open-Source/J_One) | | | ✓ | | | | | | | | | |
+| [ONE_SC](https://github.com/HTC-Open-Source/ONE_SC) | | ✓ | | | | | | | | | | |
 | [One_A9](https://github.com/HTC-Open-Source/One_A9) | | | | ✓ | | | | | | | | |
 | [One_E9](https://github.com/HTC-Open-Source/One_E9) | | | | ✓ | | | | | | | | |
 | [One_Google_Play_edition](https://github.com/HTC-Open-Source/One_Google_Play_edition) | | | ✓ | | | | | | | | | |
@@ -122,7 +123,9 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [One_M8_Google_Play_edition](https://github.com/HTC-Open-Source/One_M8_Google_Play_edition) | | | ✓ | | | | | | | | | |
 | [One_M8_dual_sim](https://github.com/HTC-Open-Source/One_M8_dual_sim) | | | ✓ | | | | | | | | | |
 | [One_M8s](https://github.com/HTC-Open-Source/One_M8s) | | | | ✓ | | | | | | | | |
+| [One_M9](https://github.com/HTC-Open-Source/One_M9) | | | | ✓ | | | | | | | | |
 | [One_M9_plus](https://github.com/HTC-Open-Source/One_M9_plus) | | | | ✓ | | | | | | | | |
 | [One_max](https://github.com/HTC-Open-Source/One_max) | | | ✓ | | | | | | | | | |
+| [One_mini](https://github.com/HTC-Open-Source/One_mini) | | | ✓ | | | | | | | | | |
 | [One_remix](https://github.com/HTC-Open-Source/One_remix) | | | ✓ | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | |
