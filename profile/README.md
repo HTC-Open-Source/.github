@@ -112,4 +112,5 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [J_Butterfly](https://github.com/HTC-Open-Source/J_Butterfly) | | | ✓ | | | | | | | | | |
 | [J_One](https://github.com/HTC-Open-Source/J_One) | | | ✓ | | | | | | | | | |
 | [One_E9](https://github.com/HTC-Open-Source/One_E9) | | | | ✓ | | | | | | | | |
+| [One_Google_Play_edition](https://github.com/HTC-Open-Source/One_Google_Play_edition) | | | ✓ | | | | | | | | | |
 | [Wildfire](https://github.com/HTC-Open-Source/Wildfire) | ✓ | | | | | | | | | | | |
