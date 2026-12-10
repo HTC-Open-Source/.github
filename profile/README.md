@@ -113,6 +113,7 @@ If you are HTC and unhappy with anything you see here, feel free to reach out: [
 | [Hero_S](https://github.com/HTC-Open-Source/Hero_S) | ✓ | | | | | | | | | | | | |
 | [INFOBAR_A02](https://github.com/HTC-Open-Source/INFOBAR_A02) | | | | ✓ | | | | | | | | | |
 | [Incredible_S](https://github.com/HTC-Open-Source/Incredible_S) | | ✓ | | | | | | | | | | | |
+| [Inspire_4G](https://github.com/HTC-Open-Source/Inspire_4G) | ✓ | | | | | | | | | | | | |
 | [J](https://github.com/HTC-Open-Source/J) | | ✓ | | ✓ | | | | | | | | | |
 | [J_Butterfly](https://github.com/HTC-Open-Source/J_Butterfly) | | | | ✓ | | | | | | | | | |
 | [J_One](https://github.com/HTC-Open-Source/J_One) | | | | ✓ | | | | | | | | | |
